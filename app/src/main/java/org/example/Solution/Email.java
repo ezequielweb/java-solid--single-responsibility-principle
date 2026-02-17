@@ -1,0 +1,37 @@
+package org.example.Solution;
+
+public class Email {
+    private String recipient;
+    private String subject;
+    private String body;
+
+    public Email(String recipient, String subject, String body) {
+        this.recipient = recipient;
+        this.subject = subject;
+        this.body = body;
+    }
+
+    public void setRecipient(String recipient) {
+        this.recipient = recipient;
+    }
+
+    public String getRecipient() {
+        return recipient;
+    }
+
+    public void setSubject(String subject) {
+        this.subject = subject;
+    }
+    
+    public String getSubject() {
+        return subject;
+    }
+
+    public void setBody(String body) {
+        this.body = body;
+    }
+
+    public String getBody() {
+        return body;
+    }
+}
